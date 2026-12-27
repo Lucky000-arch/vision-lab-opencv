@@ -1,10 +1,27 @@
 # Vision Lab — Image Filtering & Enhancement Tool
 
-A desktop image processing application built with Python, OpenCV, NumPy, and Tkinter. Load any image, tune filter parameters with live sliders, preview the before-and-after results side by side, and export the output.
+A desktop image processing application built with Python, OpenCV, NumPy, and Tkinter. Load any image, tune filter parameters with live sliders, preview before-and-after results side by side, and export the output.
+
+## Repository Structure
+
+```text
+vision-lab-opencv/
+├── src/
+│   ├── vision_lab.py          # Full 11-operation dark-theme GUI
+│   └── legacy_filter_app.py   # Classic 7-filter GUI edition
+├── assets/
+│   ├── samples/               # Sample input images
+│   └── results/               # Rendered filter & detection outputs
+├── docs/
+│   └── Python_Project.pdf     # Project documentation
+├── requirements.txt
+├── LICENSE
+└── README.md
+```
 
 ## Features
 
-`vision_lab.py` provides a dark-themed GUI with **11 real-time image operations**:
+`src/vision_lab.py` provides **11 real-time image operations**:
 
 - **Smoothing & Denoising:** Gaussian Blur, Median Blur, Bilateral Filter
 - **Edge Detection:** Sobel Gradient Magnitude, Canny Dual-Threshold Edge Detection
@@ -12,13 +29,11 @@ A desktop image processing application built with Python, OpenCV, NumPy, and Tki
 - **Stylization & Effects:** Cartoon Effect, Pencil Sketch, Gaussian Vignette
 - **Object Detection:** Haar Cascade Face & Eye Detection
 
-*(An earlier 7-filter edition is also included in `python project.py`.)*
-
 ## Sample Outputs
 
-| Original (`sample.jpeg`) | Canny Edges (`Canny_result.png`) | Cartoon Effect (`Cartoon_Effect_result.png`) | Face Detection (`Face_Detect_result.png`) |
+| Original | Canny Edges | Cartoon Effect | Face Detection |
 | :---: | :---: | :---: | :---: |
-| ![Original](sample.jpeg) | ![Canny](Canny_result.png) | ![Cartoon](Cartoon_Effect_result.png) | ![Face Detect](Face_Detect_result.png) |
+| ![Original](assets/samples/sample.jpeg) | ![Canny](assets/results/Canny_result.png) | ![Cartoon](assets/results/Cartoon_Effect_result.png) | ![Face Detect](assets/results/Face_Detect_result.png) |
 
 ## Setup & Run
 
@@ -28,11 +43,11 @@ A desktop image processing application built with Python, OpenCV, NumPy, and Tki
    ```
 2. Launch the full 11-operation GUI:
    ```bash
-   python vision_lab.py
+   python src/vision_lab.py
    ```
-   Or run the classic 7-filter version:
+   Or run the classic 7-filter edition:
    ```bash
-   python "python project.py"
+   python src/legacy_filter_app.py
    ```
 
 ## Tech Stack
